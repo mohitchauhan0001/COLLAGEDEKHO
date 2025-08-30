@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EDUPATHWAY — Home</title><link rel="stylesheet" href="style.css"></head>
+<body>
+
+<header class="nav"><div class="wrap nav-inner">
+  <a class="brand" href="index.html"><div class="logo">CD</div> COLLEGE DEKHO</a>
+  <nav><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="colleges.html">Colleges</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul></nav>
+</div></header>
+
+<div class="wrap">
+  <section class="hero">
+    <h1>FIND YOUR RIGHT CHOICE</h1>
+    <p>Search 100+ colleges by name, state, or course — fast, clean and student-friendly.</p>
+  </section>
+  <section class="section panel">
+    <h3>Quick search</h3>
+    <div class="controls">
+      <input id="searchBox" placeholder="Search college name (use Colleges page)" onfocus="window.location='colleges.html'"/>
+      <select id="stateFilter" disabled><option>Open Colleges page for filters</option></select>
+      <select id="courseFilter" disabled><option>Open Colleges page for filters</option></select>
+    </div>
+    <div><a class="btn" href="colleges.html">Open Colleges</a> <span class="badge">Tip: Use filters there</span></div>
+  </section>
+
+  <section class="section">
+    <h3>Popular categories</h3>
+    <div class="quick-links">
+      <div class="card" data-course="Engineering"><div class="card-title">Engineering</div><div class="card-meta">B.Tech / M.Tech / Diploma</div></div>
+      <div class="card" data-course="Medical"><div class="card-title">Medical</div><div class="card-meta">MBBS / BDS / Nursing</div></div>
+      <div class="card" data-course="Management"><div class="card-title">Management</div><div class="card-meta">BBA / MBA</div></div>
+      <div class="card" data-course="Law"><div class="card-title">Law</div><div class="card-meta">LLB / BA LLB / LLM</div></div>
+    </div>
+  </section>
+</div>
+<footer><div class="wrap">© 2025 COLLEGE DEKHO — A simple, map-free college finder.</div></footer>
+<script src="script.js"></script>
+<script>document.body.classList.add('page-courses');</script>
+</body></html>
